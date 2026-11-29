@@ -1,0 +1,355 @@
+:root {
+  --rojo-festivo: #b82922;
+  --rojo-oscuro: #8f1c16;
+  --verde-pino: #1d4b2f;
+  --verde-oscuro: #13331f;
+  --oliva-suave: #b8bd68;
+  --durazno-calido: #f3c496;
+  --crema-calido: #f9ead7;
+  --canela: #b5662d;
+  --canela-oscura: #874719;
+  --tinta: #23140b;
+  --tinta-suave: #4a2e1b;
+}
+/* Fondo general sólido y cálido */
+html,
+body,
+#root,
+.min-vh-100 {
+  min-height: 100vh;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+  color: var(--tinta) !important;
+  background-color: var(--crema-calido) !important;
+}
+/* Encabezado estilo catálogo navideño de lujo */
+header {
+  background-color: var(--rojo-festivo) !important;
+  border-top: 5px solid var(--verde-pino) !important;
+  border-bottom: 3px solid var(--durazno-calido) !important;
+  box-shadow: 0 4px 16px rgba(35, 20, 11, 0.14) !important;
+  padding: 1.45rem 1rem !important;
+}
+header h1 {
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.5px;
+  color: #fff8ee !important;
+  text-transform: uppercase;
+  font-size: clamp(1.55rem, 3vw, 2.25rem);
+}
+header p {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+  color: var(--durazno-calido) !important;
+  letter-spacing: 0.8px;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
+  margin-top: 0.3rem;
+}
+/* Barra de navegación sobria tipo boutique */
+nav.bg-success {
+  background-color: #f3d6b3 !important;
+  border-bottom: 1.5px solid var(--canela) !important;
+  padding: 0.5rem 0 !important;
+}
+nav .btn {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+  font-weight: 700 !important;
+  border-radius: 5px !important;
+  text-transform: uppercase;
+  font-size: 0.76rem !important;
+  letter-spacing: 0.9px;
+  padding: 0.38rem 0.9rem !important;
+  transition: all 0.16s ease !important;
+}
+
+nav .btn-outline-light {
+  color: var(--tinta-suave) !important;
+  border: 1px solid transparent !important;
+  background-color: transparent !important;
+}
+
+nav .btn-outline-light:hover {
+  background-color: var(--durazno-calido) !important;
+  border-color: var(--canela) !important;
+  color: var(--tinta) !important;
+}
+
+nav .btn-light {
+  background-color: var(--crema-calido) !important;
+  color: var(--rojo-festivo) !important;
+  border: 1.5px solid var(--canela) !important;
+  border-bottom: 3px solid var(--rojo-festivo) !important;
+}
+
+/* Paneles principales (Contenido y Redes Sociales) */
+main section > div,
+main aside > div {
+  background-color: #f5dec1 !important;
+  color: var(--tinta) !important;
+  border: 1.5px solid var(--canela) !important;
+  border-radius: 10px !important;
+  padding: 1.4rem !important;
+  box-shadow: 0 6px 18px rgba(35, 20, 11, 0.08) !important;
+}
+
+/* Títulos editoriales y textos */
+main h2 {
+  font-family: Georgia, 'Times New Roman', serif !important;
+  color: var(--rojo-festivo) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.6px;
+  border-bottom: 1.5px solid var(--canela);
+  padding-bottom: 0.45rem;
+}
+main h4,
+main h5 {
+  font-family: Georgia, 'Times New Roman', serif !important;
+  letter-spacing: 0.3px;
+}
+main h4,
+main .text-success {
+  color: var(--verde-pino) !important;
+  font-weight: 700 !important;
+}
+main h5,
+main .text-danger {
+  color: var(--rojo-festivo) !important;
+  font-weight: 700 !important;
+}
+main p,
+main small,
+main span,
+main li,
+main .text-muted {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+  color: var(--tinta-suave) !important;
+  line-height: 1.55;
+}
+
+/* Tarjetas de catálogo */
+.card {
+  background-color: #edd0ae !important;
+  color: var(--tinta) !important;
+  border: 1px solid var(--canela) !important;
+  border-top: 3px solid var(--canela-oscura) !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(35, 20, 11, 0.07) !important;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease !important;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--rojo-festivo) !important;
+  box-shadow: 0 8px 18px rgba(35, 20, 11, 0.12) !important;
+}
+
+.badge.bg-success {
+  background-color: var(--verde-pino) !important;
+  color: #fff8ee !important;
+  border-radius: 4px !important;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  padding: 0.32em 0.65em;
+}
+
+/* Bloques de Estados y lista de página Libre */
+.bg-light.border.rounded,
+.list-group-item {
+  background-color: #edd0ae !important;
+  color: var(--tinta) !important;
+  border: 1px solid var(--canela) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px rgba(35, 20, 11, 0.05);
+}
+
+/* Cuadro numérico y botón Comprobar compactos */
+.input-dias-navidad {
+  width: 78px !important;
+  height: 30px !important;
+  background-color: #fff6ea !important;
+  color: var(--tinta) !important;
+  border: 1.5px solid var(--canela) !important;
+  border-radius: 5px !important;
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  text-align: center;
+  padding: 0.2rem 0.4rem !important;
+  transition: border-color 0.16s ease, background-color 0.16s ease !important;
+}
+
+.input-dias-navidad:focus {
+  outline: none !important;
+  background-color: #fcebd5 !important;
+  border-color: var(--rojo-festivo) !important;
+  box-shadow: 0 0 0 2px rgba(184, 41, 34, 0.16) !important;
+}
+
+.input-dias-navidad + .btn-warning {
+  height: 30px !important;
+  padding: 0.2rem 0.75rem !important;
+  font-size: 0.8rem !important;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Carrusel */
+#carruselNavidad {
+  border: 1.5px solid var(--canela) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 6px 16px rgba(35, 20, 11, 0.11) !important;
+}
+
+#carruselNavidad .carousel-caption {
+  background-color: rgba(35, 20, 11, 0.88) !important;
+  border-bottom: 2px solid var(--durazno-calido);
+  border-radius: 6px !important;
+}
+
+#carruselNavidad .carousel-caption h5,
+#carruselNavidad .carousel-caption p {
+  color: #fff8ee !important;
+}
+
+/* Botones de acción y redes sociales */
+.btn-danger {
+  background-color: var(--rojo-festivo) !important;
+  border-color: var(--rojo-oscuro) !important;
+  color: #fff8ee !important;
+  border-radius: 6px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.4px;
+}
+
+.btn-danger:hover {
+  background-color: var(--rojo-oscuro) !important;
+}
+
+.btn-success {
+  background-color: var(--verde-pino) !important;
+  border-color: var(--verde-oscuro) !important;
+  color: #fff8ee !important;
+  border-radius: 6px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.4px;
+}
+
+.btn-success:hover {
+  background-color: var(--verde-oscuro) !important;
+}
+
+.btn-warning {
+  background-color: var(--oliva-suave) !important;
+  border-color: var(--verde-pino) !important;
+  color: var(--tinta) !important;
+  border-radius: 6px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.4px;
+}
+
+aside .btn {
+  border-radius: 6px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.4px;
+  padding: 0.52rem 0.9rem !important;
+  transition: all 0.16s ease !important;
+}
+
+aside .btn + .btn {
+  margin-top: 0.45rem;
+}
+
+aside .btn-outline-primary {
+  background-color: var(--verde-pino) !important;
+  border-color: var(--verde-oscuro) !important;
+  color: #fff8ee !important;
+}
+
+aside .btn-outline-danger {
+  background-color: var(--rojo-festivo) !important;
+  border-color: var(--rojo-oscuro) !important;
+  color: #fff8ee !important;
+}
+
+aside .btn-outline-dark {
+  background-color: var(--canela) !important;
+  border-color: var(--canela-oscura) !important;
+  color: #fff8ee !important;
+}
+
+aside .btn:hover {
+  filter: brightness(0.94);
+  transform: translateX(2px);
+}
+
+/* Pie de página */
+footer {
+  background-color: var(--verde-pino) !important;
+  border-top: 3px solid var(--durazno-calido) !important;
+  color: #fff8ee !important;
+  padding: 1.1rem 1rem !important;
+}
+
+footer p,
+footer strong {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+  color: #fff8ee !important;
+  letter-spacing: 0.3px;
+}
+.tablero-memo {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.carta-memo {
+  aspect-ratio: 1;
+  font-size: 2.2rem;
+  border: 3px solid #1b5e20;
+  border-radius: 12px;
+  background: #b71c1c;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.carta-memo:hover {
+  transform: scale(1.05);
+}
+
+.carta-memo.abierta {
+  background: #fffde7;
+}
+
+.carta-memo.encontrada {
+  background: #c8e6c9;
+  border-color: #fbc02d;
+  cursor: default;
+}
+
+.btn-reiniciar {
+  margin-top: 15px;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #b71c1c;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-reiniciar:hover {
+  background: #8e1515;
+}
+
+.mensaje-ganaste {
+  margin: 15px auto 0;
+  max-width: 400px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #c8e6c9;
+  color: #1b5e20;
+  font-weight: 600;
+}
